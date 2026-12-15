@@ -30,6 +30,11 @@ Sensor ─serial─► on-site collector (checksum, retry queue)
    Cron (5 min) ─► alert rules ─► email
 ```
 
+## Code samples
+
+- `worker.mjs`: the Cloudflare Worker: constant-time token check, strict validation of every reading, ordered insert with 30-day retention, and the live/offline health rule used by the dashboard.
+- `schema.sql`: the D1 readings table.
+
 ## My role
 
 Designed and built end to end: requirements, architecture, backend, frontend, deployment and maintenance. I use AI coding agents (Claude, Codex) for speed and own the review and testing.
