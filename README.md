@@ -44,6 +44,6 @@ Designed and built end to end: requirements, architecture, backend, frontend, de
 The full source code is private. This repository shows what the project does, how it is built, and a few representative code samples.
 A code walkthrough or temporary read access is available on request.
 
-**Contact:** Virender Hooda · virender_h@yahoo.in · [Portfolio](https://virender-portfolio.pages.dev) · [All projects](https://github.com/hooda143)
+**Contact:** Virender Hooda · ilovevics143@gmail.com · [Portfolio](https://virender-portfolio.pages.dev) · [All projects](https://github.com/hooda143)
 
 © Virender Hooda. All rights reserved. The code samples are shared for review only.
